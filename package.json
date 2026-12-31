@@ -1,0 +1,9 @@
+{
+  "name":"staffos-website",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "description":"Independent StaffOS marketing site, sandbox demo and secure dashboard gateway",
+  "engines":{"node":">=22.15.0"},
+  "scripts":{"start":"node --env-file-if-exists=.env server.mjs","test":"node --test","check":"node --check server.mjs && node --check public/marketing.js && node --check public/dashboard.js && node --check public/demo.js"}
+}

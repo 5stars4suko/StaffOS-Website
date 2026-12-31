@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="color-scheme" content="dark"><meta name="theme-color" content="#09090b">
+ <title>StaffOS — The Staff Operating System</title>
+ <meta name="description" content="Manage, develop, and empower your Discord staff team with StaffOS. Explore the interactive demo and connect your server.">
+ <link rel="icon" href="/brand-logo"><link rel="stylesheet" href="/marketing.css">
+ <script src="/marketing.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="nav-wrap">
+  <a class="wordmark" href="/" aria-label="StaffOS home"><img src="/brand-logo" alt=""><span>Staff<span class="purple">OS</span></span></a>
+  <button id="mobile-menu" class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+  <nav id="site-nav" aria-label="Main navigation">
+   <a href="/features">Features</a><a href="/demo">Interactive demo</a><a href="/docs">Documentation</a><a href="/support">Support</a>
+  </nav>
+  <div class="header-actions"><a class="login" href="/dashboard">Log in</a><a class="button primary install-link" href="/install">Add to Discord <span aria-hidden="true">↗</span></a></div>
+ </div>
+</header>
+<main id="main">
+ <section class="hero wrap">
+  <div class="hero-copy">
+   <span class="product-label"><span></span>The Staff Operating System</span>
+   <h1>Your staff team.<br><span>Finally organized.</span></h1>
+   <p>The all-in-one operating system for managing, developing, and empowering your Discord staff team.</p>
+   <div class="hero-cta"><a href="/install" class="button primary install-link">Add StaffOS <span aria-hidden="true">↗</span></a><a href="/demo" class="button secondary">Explore dashboard <span aria-hidden="true">→</span></a></div>
+   <div class="hero-note"><span class="check">✓</span> Real management workflows <span class="note-dot"></span> No setup required for the demo</div>
+  </div>
+  <div class="preview-wrap">
+   <div class="preview-window">
+    <div class="preview-top"><div class="window-dots"><i></i><i></i><i></i></div><span>staffos / workspace</span><span class="demo-label">Interactive demo</span></div>
+    <div class="preview-shell">
+     <aside class="preview-side">
+      <div class="preview-brand"><img src="/brand-logo" alt="">StaffOS</div>
+      <div class="preview-server"><span class="mini-avatar server-icon">N</span><div><strong>Nova Community</strong><small>Demo workspace</small></div><span>⌄</span></div>
+      <small class="preview-group">WORKSPACE</small>
+      <div id="preview-nav" class="preview-nav"><button data-tab="overview" class="active">⌂ <span>Overview</span></button><button data-tab="staff">♙ <span>Staff</span></button><button data-tab="tasks">▤ <span>Tasks</span></button><button data-tab="setup">⚙ <span>Auto Setup</span></button></div>
+      <div class="preview-bottom"><span class="mini-avatar">S</span><div><strong>Demo manager</strong><small>Owner access</small></div></div>
+     </aside>
+     <section class="preview-content" id="preview-content" aria-live="polite"></section>
+    </div>
+   </div>
+   <div class="preview-footer"><span><i></i> Sample data · no real server actions</span><a href="/demo">Open full demo →</a></div>
+  </div>
+ </section>
+ <section class="workflow-band">
+  <div class="wrap workflow-row"><span class="workflow-caption">CONNECTED WORKFLOW</span><div><b>01</b> <span>Connect Discord</span></div><span class="connector">→</span><div><b>02</b> <span>Configure staff</span></div><span class="connector">→</span><div><b>03</b> <span>Manage with clarity</span></div></div>
+ </section>
+ <section class="section wrap" id="features">
+  <div class="section-heading"><span class="kicker">Everything in one workspace</span><h2>Less managing systems.<br>More managing your team.</h2><p>From the first application to the next promotion, the work is connected.</p></div>
+  <div class="feature-grid">
+   <article class="feature feature-large"><div class="feature-text"><span class="feature-icon">⚙</span><h3>Set up in minutes, not hours.</h3><p>Detect existing roles, channels and potential managers. Review exactly what changes before you apply.</p><a href="/demo?view=settings">Try Auto Setup →</a></div><div class="feature-widget scan-widget"><div class="widget-title"><div><strong>Server scan</strong><small>Nova Community · demo</small></div><span class="success-chip">Review</span></div><div class="scan-item"><span class="dot green"></span><div><strong>Staff roles</strong><small>4 candidate roles detected</small></div><span>✓</span></div><div class="scan-item"><span class="dot amber"></span><div><strong>Management access</strong><small>Owner confirmation required</small></div><span>⌄</span></div><div class="scan-item"><span class="dot purple-dot"></span><div><strong>Report channel</strong><small>Private channel recommended</small></div><span>→</span></div><div class="widget-action">Review suggested configuration <span>→</span></div></div></article>
+   <article class="feature feature-large"><div class="feature-text"><span class="feature-icon">▤</span><h3>Make work accountable.</h3><p>Assign tasks, review evidence and track weekly goals. Every completed task has a real verification history.</p><a href="/demo?view=tasks">Explore tasks →</a></div><div class="feature-widget task-widget"><div class="widget-title"><div><strong>Assignments</strong><small>Demo board</small></div><span class="muted">3 open</span></div><div class="mini-board"><div><small>To do</small><div class="mini-task"><b>Review tickets</b><p>Alex · Today</p><span class="tiny-chip">Open</span></div><div class="mini-task"><b>Update guide</b><p>Jamie · Fri</p></div></div><div><small>Review</small><div class="mini-task"><b>Check reports</b><p>Riley · Proof attached</p><span class="tiny-chip amber-chip">Submitted</span></div></div><div><small>Done</small><div class="mini-task"><b>Welcome new staff</b><p>Verified</p><span class="tiny-chip green-chip">Complete</span></div></div></div></div></article>
+   <article class="feature"><span class="feature-icon">♙</span><h3>Staff profiles</h3><p>Responsibilities, progress, training and management history in one place.</p><a href="/demo?view=staff">Open a profile →</a></article>
+   <article class="feature"><span class="feature-icon">◎</span><h3>Recruitment</h3><p>Open custom positions, review applications and onboard candidates without losing context.</p><a href="/demo?view=recruit">View applications →</a></article>
+   <article class="feature"><span class="feature-icon">▥</span><h3>Performance</h3><p>Track verified activity and weekly targets. See who needs support or is ready for a review.</p><a href="/demo?view=reports">Explore performance →</a></article>
+  </div>
+ </section>
+ <section class="section wrap final-section"><div class="final-cta"><div><h2>Your next staff meeting starts here.</h2><p>Explore StaffOS with a fictional server or connect your own Discord community.</p></div><div class="hero-cta"><a class="button primary install-link" href="/install">Add StaffOS ↗</a><a class="button secondary" href="/demo">Try interactive demo →</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid"><div><a class="wordmark" href="/"><img src="/brand-logo" alt=""><span>Staff<span class="purple">OS</span></span></a><p>The staff management workspace for Discord communities.</p></div><div><strong>Product</strong><a href="/features">Features</a><a href="/demo">Interactive demo</a><a href="/changelog">Changelog</a></div><div><strong>Resources</strong><a href="/docs">Documentation</a><a href="/faq">FAQ</a><a href="/support">Support</a><a href="/status">System status</a></div><div><strong>Legal</strong><a href="/privacy">Privacy notice</a><a href="/terms">Terms of service</a></div></div><div class="wrap footer-bottom"><span>StaffOS · by 5stars4suko</span><span>Manage with clarity.</span></div></footer>
+</body></html>
