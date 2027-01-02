@@ -1,6 +1,10 @@
-# StaffOS Website 1.0.0
+# StaffOS Website 1.1.0
 
 Standalone website for StaffOS, by 5stars4suko. This is a **separate Node service**, not a bot replacement. The StaffOS 2.0.0 bot owns Discord authentication, permissions and all persisted staff data. There is no duplicate staff database.
+
+## 1.1.0 upgrade
+
+This release supports StaffOS bot 2.2.0's verified developer configuration permissions. Update the existing website service source without changing PUBLIC_URL, BOT_BACKEND_URL, OAuth callback, database or other configuration. Set STAFFOS_DEVELOPER_IDS on the **bot service** only. Developers must sign in to Discord and remain members of the server. Configuration-only developers see settings, roles, goals and openings but not private management views. Permission enforcement is on the bot backend, not this UI. Also supports the hierarchy synchronization control from bot 2.1.0. Older bot APIs continue to work for owners and managers.
 
 ## What is inside
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## Website 1.1.0
+
+- Verified developer configuration-only navigation and member access label; private staff management access remains separate.
+- Discord hierarchy rank preview and Apply & sync ranks control.
+- Existing gateway, public site, OAuth and demo retained.
+
+--- Earlier history ---
+
+# Changelog
+
 ## Website 1.0.0 (2026-12-31)
 
 - Extracted the dashboard into an independent deployable website and preserved its real StaffOS 2.0 data contract.

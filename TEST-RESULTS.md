@@ -1,3 +1,9 @@
+# Website 1.1.0 verification
+
+18/18 automated tests passed (15 existing gateway/demo and 3 capability/navigation policy tests); syntax checks passed. Bot 2.2.0 tests prove the developer authorization, privacy filtering and membership checks. Live browser rendering, actual Discord OAuth and production deployment remain unverified.
+
+--- Previous verification ---
+
 # Test results and release limitations
 
 ## Automated checks (executed)
